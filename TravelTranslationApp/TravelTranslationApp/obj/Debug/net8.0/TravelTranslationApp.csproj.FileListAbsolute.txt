@@ -1,0 +1,11 @@
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.csproj.AssemblyReference.cache
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\rpswa.dswa.cache.json
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.AssemblyInfoInputs.cache
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.AssemblyInfo.cs
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.csproj.CoreCompileInputs.cache
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.RazorAssemblyInfo.cache
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.RazorAssemblyInfo.cs
+C:\Users\chris\OneDrive\Desktop\NWU Klasse\B.Sc IT\Travel Translation App\TravelTranslationApp\TravelTranslationApp\obj\Debug\net8.0\TravelTranslationApp.sourcelink.json
