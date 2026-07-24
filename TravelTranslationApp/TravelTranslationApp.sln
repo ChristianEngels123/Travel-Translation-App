@@ -3,7 +3,7 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.14.37502.11 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelTranslationApp", "TravelTranslationApp\TravelTranslationApp.csproj", "{1B7FB109-26C1-480A-BABB-0287308581D6}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TravelTranslationApp", "TravelTranslationApp\TravelTranslationApp.csproj", "{99ABF643-827E-4298-BA90-579C81F66367}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -11,15 +11,15 @@ Global
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
-		{1B7FB109-26C1-480A-BABB-0287308581D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{1B7FB109-26C1-480A-BABB-0287308581D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{1B7FB109-26C1-480A-BABB-0287308581D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{1B7FB109-26C1-480A-BABB-0287308581D6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{99ABF643-827E-4298-BA90-579C81F66367}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99ABF643-827E-4298-BA90-579C81F66367}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99ABF643-827E-4298-BA90-579C81F66367}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99ABF643-827E-4298-BA90-579C81F66367}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(ExtensibilityGlobals) = postSolution
-		SolutionGuid = {A705ACE5-BC83-4B24-8B23-5D65B972A7DC}
+		SolutionGuid = {3B06AACC-9C69-442F-BFAC-DB9D89C7078D}
 	EndGlobalSection
 EndGlobal

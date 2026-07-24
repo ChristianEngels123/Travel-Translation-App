@@ -17,9 +17,9 @@ namespace TravelTranslationApp.Services
         {
             _configuration = configuration;
             
-            // Initialize Azure Translator client - CORRECTED
-            string endpoint = configuration["AzureTranslator:Endpoint"];
+            // Initialize Azure Translator client
             string apiKey = configuration["AzureTranslator:ApiKey"];
+            string endpoint = configuration["AzureTranslator:Endpoint"];
 
             // Correct way to initialize TextTranslationClient
             _translationClient = new TextTranslationClient(new AzureKeyCredential(apiKey), new Uri(endpoint));
@@ -163,8 +163,7 @@ namespace TravelTranslationApp.Services
         {
             try
             {
-                // For now, return a hardcoded list of supported languages
-                // Azure SDK doesn't expose GetLanguagesAsync in the same way
+                // Return a hardcoded list of supported languages for Azure Translator
                 var languages = new List<Language>
                 {
                     new Language { Code = "en", Name = "English" },
@@ -180,7 +179,13 @@ namespace TravelTranslationApp.Services
                     new Language { Code = "zh-Hant", Name = "Chinese (Traditional)" },
                     new Language { Code = "ar", Name = "Arabic" },
                     new Language { Code = "hi", Name = "Hindi" },
-                    // Add more as needed
+                    new Language { Code = "nl", Name = "Dutch" },
+                    new Language { Code = "pl", Name = "Polish" },
+                    new Language { Code = "tr", Name = "Turkish" },
+                    new Language { Code = "vi", Name = "Vietnamese" },
+                    new Language { Code = "th", Name = "Thai" },
+                    new Language { Code = "id", Name = "Indonesian" },
+                    new Language { Code = "fi", Name = "Finnish" },
                 };
 
                 return await Task.FromResult(languages);
@@ -191,10 +196,4 @@ namespace TravelTranslationApp.Services
             }
         }
     }
-
-    /*public class Language
-    {
-        public string Code { get; set; }
-        public string Name { get; set; }
-    }*/
 }

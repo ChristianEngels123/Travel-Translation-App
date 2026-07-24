@@ -12,11 +12,11 @@ using System;
 using System.Reflection;
 
 [assembly: Microsoft.AspNetCore.Identity.UI.UIFrameworkAttribute("Bootstrap5")]
-[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("aspnet-TravelTranslationApp-bf476451-0fd6-4ff1-af04-9633a941dc99")]
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("aspnet-TravelTranslationApp-cc7801e3-e93b-477b-9c14-7815edd8d38e")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("TravelTranslationApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4b8e76d9e9783fc964eee1bf891ee649fe34881e")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c3c5204de42861ecfbdefe42db25e5926c37d3a9")]
 [assembly: System.Reflection.AssemblyProductAttribute("TravelTranslationApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TravelTranslationApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

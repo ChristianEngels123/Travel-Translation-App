@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
+﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using TravelTranslationApp.Models;
 
@@ -11,6 +12,7 @@ namespace TravelTranslationApp.Data
         {
         }
 
+		public DbSet<User> User { get; set; }
         public DbSet<Translation> Translations { get; set; }
         public DbSet<UserPreference> UserPreferences { get; set; }
 
@@ -20,16 +22,16 @@ namespace TravelTranslationApp.Data
 
             // User-Translation relationship (using IdentityUser)
             builder.Entity<Translation>()
-                .HasOne<IdentityUser>()
-                .WithMany()
+                .HasOne(t => t.User)
+                .WithMany(u => u.Translations)
                 .HasForeignKey(t => t.UserId)
                 .OnDelete(DeleteBehavior.Cascade);
 
             // User-UserPreference relationship (one-to-one)
             builder.Entity<UserPreference>()
-                .HasOne<IdentityUser>()
-                .WithMany()
-                .HasForeignKey(p => p.UserId)
+                .HasOne(p => p.User)
+                .WithOne(u => u.UserPreference)
+                .HasForeignKey<UserPreference>(p => p.UserId)
                 .OnDelete(DeleteBehavior.Cascade);
         }
     }
