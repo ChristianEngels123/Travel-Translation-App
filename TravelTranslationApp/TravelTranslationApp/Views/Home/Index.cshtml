@@ -1,8 +1,152 @@
 ﻿@{
-    ViewData["Title"] = "Home Page";
+    ViewData["Title"] = "Home";
 }
 
-<div class="text-center">
-    <h1 class="display-4">Welcome</h1>
-    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+<div class="home-container">
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1 class="hero-title">Welcome to Travel Translation</h1>
+            <p class="hero-subtitle">
+                Break language barriers and explore the world with confidence
+            </p>
+            <p class="hero-description">
+                Translate between any languages and discover official languages of countries around the world
+            </p>
+            
+            @if (User.Identity.IsAuthenticated)
+            {
+                <div class="hero-buttons">
+                    <a href="@Url.Action("Dashboard")" class="btn btn-primary btn-lg">
+                        Go to Dashboard
+                    </a>
+                </div>
+            }
+            else
+            {
+                <div class="hero-buttons">
+                    <a href="/Identity/Account/Register" class="btn btn-primary btn-lg">
+                        Get Started
+                    </a>
+                    <a href="/Identity/Account/Login" class="btn btn-secondary btn-lg">
+                        Sign In
+                    </a>
+                </div>
+            }
+        </div>
+        <div class="hero-image">
+            <div class="globe-icon">🌍</div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Our Features</h2>
+            
+            <div class="features-grid">
+                <!-- Feature 1: Translation -->
+                <div class="feature-card">
+                    <div class="feature-icon">🌐</div>
+                    <h3 class="feature-title">Universal Translation</h3>
+                    <p class="feature-description">
+                        Translate between any two languages with our powerful translation engine.
+                        Supports 130+ languages worldwide.
+                    </p>
+                </div>
+
+                <!-- Feature 2: Travel Companion -->
+                <div class="feature-card">
+                    <div class="feature-icon">✈️</div>
+                    <h3 class="feature-title">Travel Companion</h3>
+                    <p class="feature-description">
+                        Select any country and instantly translate to all its official languages.
+                        Perfect for international travel and business.
+                    </p>
+                </div>
+
+                <!-- Feature 3: History -->
+                <div class="feature-card">
+                    <div class="feature-icon">📚</div>
+                    <h3 class="feature-title">Translation History</h3>
+                    <p class="feature-description">
+                        Keep track of all your translations. Access your history anytime and learn from past translations.
+                    </p>
+                </div>
+
+                <!-- Feature 4: Personalization -->
+                <div class="feature-card">
+                    <div class="feature-icon">⚙️</div>
+                    <h3 class="feature-title">Personalization</h3>
+                    <p class="feature-description">
+                        Customize your experience with user preferences, default languages, and theme settings.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Actions Section (Only shown to authenticated users) -->
+    @if (User.Identity.IsAuthenticated)
+    {
+        <section class="quick-actions-section">
+            <div class="container">
+                <h2 class="section-title">Quick Actions</h2>
+                
+                <div class="quick-actions-grid">
+                    <a href="/Translation/Translate" class="quick-action-card">
+                        <div class="action-icon">🌐</div>
+                        <div class="action-text">
+                            <h3>Translate</h3>
+                            <p>Start a new translation</p>
+                        </div>
+                    </a>
+
+                    <a href="/TravelCompanion/SelectCountry" class="quick-action-card">
+                        <div class="action-icon">✈️</div>
+                        <div class="action-text">
+                            <h3>Travel Companion</h3>
+                            <p>Translate for a country</p>
+                        </div>
+                    </a>
+
+                    <a href="/History/View" class="quick-action-card">
+                        <div class="action-icon">📚</div>
+                        <div class="action-text">
+                            <h3>View History</h3>
+                            <p>See past translations</p>
+                        </div>
+                    </a>
+
+                    <a href="/Profile/Edit" class="quick-action-card">
+                        <div class="action-icon">👤</div>
+                        <div class="action-text">
+                            <h3>My Profile</h3>
+                            <p>Manage your account</p>
+                        </div>
+                    </a>
+                </div>
+            </div>
+        </section>
+    }
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="cta-content">
+            <h2>Ready to Start Translating?</h2>
+            <p>Join thousands of users who are breaking language barriers worldwide</p>
+            @if (!User.Identity.IsAuthenticated)
+            {
+                <a href="/Identity/Account/Register" class="btn btn-primary btn-lg">
+                    Create Free Account
+                </a>
+            }
+            else
+            {
+                <a href="@Url.Action("Dashboard")" class="btn btn-primary btn-lg">
+                    Go to Dashboard
+                </a>
+            }
+        </div>
+    </section>
 </div>

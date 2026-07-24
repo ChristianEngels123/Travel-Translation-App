@@ -1,0 +1,92 @@
+@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="dashboard-container">
+    <!-- Welcome Header -->
+    <section class="dashboard-header">
+        <div class="welcome-section">
+            <h1>Welcome back, @User.Identity.Name!</h1>
+            <p>Here's your translation dashboard</p>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="dashboard-stats">
+        <div class="stat-card">
+            <div class="stat-icon">📊</div>
+            <div class="stat-content">
+                <h3>Total Translations</h3>
+                <p class="stat-number">@ViewBag.TranslationCount</p>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">🌐</div>
+            <div class="stat-content">
+                <h3>Languages Used</h3>
+                <p class="stat-number">@(ViewBag.RecentTranslations?.Count() ?? 0)</p>
+            </div>
+        </div>
+
+        <div class="stat-card">
+            <div class="stat-icon">✈️</div>
+            <div class="stat-content">
+                <h3>Countries Explored</h3>
+                <p class="stat-number">Coming Soon</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Start Section -->
+    <section class="dashboard-quick-start">
+        <h2>Quick Start</h2>
+        <div class="quick-start-buttons">
+            <a href="/Translation/Translate" class="btn-action">
+                <span class="action-icon">🌐</span>
+                <span>New Translation</span>
+            </a>
+            <a href="/TravelCompanion/SelectCountry" class="btn-action">
+                <span class="action-icon">✈️</span>
+                <span>Travel Companion</span>
+            </a>
+            <a href="/History/View" class="btn-action">
+                <span class="action-icon">📚</span>
+                <span>View History</span>
+            </a>
+        </div>
+    </section>
+
+    <!-- Recent Translations -->
+    <section class="dashboard-recent">
+        <h2>Recent Translations</h2>
+        @if (ViewBag.RecentTranslations != null && ViewBag.RecentTranslations.Count > 0)
+        {
+            <div class="translations-list">
+                @foreach (var translation in ViewBag.RecentTranslations)
+                {
+                    <div class="translation-item">
+                        <div class="translation-languages">
+                            <span class="language-badge">@translation.SourceLanguage</span>
+                            <span class="arrow">→</span>
+                            <span class="language-badge">@translation.TargetLanguage</span>
+                        </div>
+                        <div class="translation-text">
+                            <p class="source-text">@translation.SourceText</p>
+                            <p class="translated-text">@translation.TranslatedText</p>
+                        </div>
+                        <div class="translation-date">
+                            @translation.TranslatedAt.ToString("MMM dd, yyyy")
+                        </div>
+                    </div>
+                }
+            </div>
+        }
+        else
+        {
+            <div class="no-translations">
+                <p>No translations yet. <a href="/Translation/Translate">Start translating now!</a></p>
+            </div>
+        }
+    </section>
+</div>
